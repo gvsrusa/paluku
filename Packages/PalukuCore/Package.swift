@@ -7,7 +7,7 @@ let package = Package(
     products: [.library(name: "PalukuCore", targets: ["PalukuCore"])],
     dependencies: [
         .package(url: "https://github.com/argmaxinc/WhisperKit", from: "1.1.0"),
-        .package(url: "https://github.com/modelcontextprotocol/swift-sdk", from: "0.12.1"),
+        .package(url: "https://github.com/modelcontextprotocol/swift-sdk", from: "1.0.0"),
     ],
     targets: [
         .target(name: "PalukuCore", dependencies: [
